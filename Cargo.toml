@@ -1,0 +1,42 @@
+[package]
+name = "causaldata"
+version = "0.1.7"
+edition = "2024"
+rust-version = "1.85"
+description = "Example data sets for causal inference textbooks, returned as Polars DataFrames"
+license = "MIT"
+repository = "https://github.com/vaijira/causaldata-rs"
+readme = "README.md"
+keywords = ["causal-inference", "econometrics", "datasets", "polars", "statistics"]
+categories = ["science", "data-structures"]
+include = [
+    "src/**/*.rs",
+    "data/**",
+    "examples/**",
+    "tests/**",
+    "LICENSE",
+    "README.md",
+]
+
+[workspace]
+members = [".", "xtask"]
+default-members = ["."]
+
+[dependencies]
+dta = "0.6"
+polars = { version = "0.54", default-features = false, features = [
+    "csv",
+    "dtype-i8",
+    "dtype-i16",
+    "dtype-date",
+    "dtype-datetime",
+    "fmt",
+] }
+ndarray = { version = "0.17", optional = true }
+
+[features]
+default = ["ndarray"]
+ndarray = ["dep:ndarray", "polars/ndarray"]
+
+[dev-dependencies]
+polars = { version = "0.54", default-features = false, features = ["fmt"] }

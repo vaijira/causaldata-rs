@@ -1,0 +1,6 @@
+# Pinned upstream revision of NickCH-K/causaldata.
+# Managed by `cargo xtask sync` — do not edit manually unless pinning a specific commit.
+repo = "https://github.com/NickCH-K/causaldata"
+branch = "main"
+rev = "94e0c05b394597b65fd7b3722b3fbd62f7a6c113"
+python_subdir = "Python/causaldata"
