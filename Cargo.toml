@@ -3,11 +3,13 @@ name = "causaldata"
 version = "0.1.7"
 edition = "2024"
 rust-version = "1.98"
+authors = ["Jorge Perez Burgos <vaijira@gmail.com>"]
 description = "Example data sets for causal inference textbooks, returned as Polars DataFrames"
 license = "MIT"
 repository = "https://github.com/vaijira/causaldata-rs"
+documentation = "https://docs.rs/causaldata"
 readme = "README.md"
-keywords = ["causal-inference", "econometrics", "datasets", "polars", "statistics"]
+keywords = ["causal-inference", "causality", "econometrics", "datasets", "polars", "statistics"]
 categories = ["science", "data-structures"]
 include = [
     "src/**/*.rs",

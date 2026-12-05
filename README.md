@@ -117,8 +117,9 @@ excluded), packaging is straightforward:
 ```sh
 cargo xtask verify   # fmt, clippy, tests (default + no-default-features)
 cargo package        # ~2.6 MiB compressed, well under crates.io's 10 MiB limit
-cargo publish
 ```
+
+Pushing a version tag matching `Cargo.toml` (for example `git tag v0.1.7 && git push origin v0.1.7`) triggers `.github/workflows/release.yml`, which verifies the crate, publishes to `crates.io` using `CARGO_REGISTRY_TOKEN`, and creates a GitHub Release.
 
 ## Tests
 
