@@ -9,7 +9,7 @@ license = "MIT"
 repository = "https://github.com/vaijira/causaldata-rs"
 documentation = "https://docs.rs/causaldata"
 readme = "README.md"
-keywords = ["causal-inference", "causality", "econometrics", "datasets", "polars", "statistics"]
+keywords = ["causal-inference", "causality", "econometrics", "datasets", "polars"]
 categories = ["science", "data-structures"]
 include = [
     "src/**/*.rs",
