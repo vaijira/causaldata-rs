@@ -13,7 +13,7 @@ jobs:
     name: Format, clippy, test, doc, package
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: dtolnay/rust-toolchain@stable
         with:
@@ -41,7 +41,7 @@ jobs:
     name: Verify pinned upstream sync
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: dtolnay/rust-toolchain@stable
         with:
@@ -53,12 +53,12 @@ jobs:
         run: cargo xtask sync --check
 
   msrv:
-    name: MSRV (Rust 1.85)
+    name: MSRV (Rust 1.98)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: dtolnay/rust-toolchain@1.85
+      - uses: dtolnay/rust-toolchain@1.98
 
       - uses: Swatinem/rust-cache@v2
 
